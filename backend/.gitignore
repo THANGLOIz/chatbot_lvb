@@ -1,0 +1,5 @@
+.venv
+.requirements
+.data
+.config
+.storage
