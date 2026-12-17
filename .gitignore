@@ -1,1 +1,3 @@
 backend/config/users.json
+.venv/
+frontend/node_modules
