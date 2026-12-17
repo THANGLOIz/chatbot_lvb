@@ -1,0 +1,30 @@
+{
+  "ngay_ap_dung": "2026-12-01 (mẫu)",
+  "ty_gia": [
+    {
+      "ma_tien": "USD",
+      "mua": 21500,
+      "ban": 21650,
+      "don_vi": "LAK"
+    },
+    {
+      "ma_tien": "THB",
+      "mua": 600,
+      "ban": 625,
+      "don_vi": "LAK"
+    },
+    {
+      "ma_tien": "VND",
+      "mua": 0.83,
+      "ban": 0.87,
+      "don_vi": "LAK"
+    },
+    {
+      "ma_tien": "EUR",
+      "mua": 23800,
+      "ban": 24100,
+      "don_vi": "LAK"
+    }
+  ],
+  "ghi_chu": "Tỷ giá mẫu để test, không phải tỷ giá thật."
+}

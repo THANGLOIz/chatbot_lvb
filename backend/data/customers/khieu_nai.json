@@ -1,0 +1,16 @@
+[
+  {
+    "ma": "KN-2026-001",
+    "ma_kh": "KH0002",
+    "ngay": "2026-11-03",
+    "noi_dung": "Khách phản ánh bị trừ phí duy trì tài khoản dù số dư trên 1.000.000 LAK.",
+    "trang_thai": "Đã xử lý - hoàn phí 10.000 LAK"
+  },
+  {
+    "ma": "KN-2026-002",
+    "ma_kh": "KH0004",
+    "ngay": "2026-11-18",
+    "noi_dung": "Chuyển khoản qua LVBDigiBank bị treo, chưa nhận được OTP.",
+    "trang_thai": "Đang xử lý - chuyển bộ phận IT"
+  }
+]

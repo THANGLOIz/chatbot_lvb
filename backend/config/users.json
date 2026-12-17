@@ -1,0 +1,26 @@
+{
+  "nhanvien": {
+    "name": "Nhân viên mẫu",
+    "role": "employee",
+    "salt": "729b2259fa7b363f174ffd8e4c2fa011",
+    "hash": "1fd95857b484d42b0899028da2b96e16e30393544c6c125c296e99cc7474c500"
+  },
+  "cskh": {
+    "name": "CSKH mẫu",
+    "role": "customer_service",
+    "salt": "48358bd8bd8c25c4010502dd1bbd8f95",
+    "hash": "ac9f0588c1be1c408346fc120aa0129fcaf9be9764705bee9daa77700bfe06e3"
+  },
+  "nhansu": {
+    "name": "Nhân sự mẫu",
+    "role": "hr",
+    "salt": "29a30e72dbd5bf424b75d89a4636f689",
+    "hash": "64c51be2ca1a36479d64586e7d90fe854b582a893a8e312a4c4d272f129ea2b9"
+  },
+  "admin": {
+    "name": "Quản trị",
+    "role": "admin",
+    "salt": "e39a5003262ae21563d308df27dd18c2",
+    "hash": "ef040f950a5aa04ed2daed1ffd7af43fc0537e82a3d79d7f3fa47e9bc8ea90f8"
+  }
+}

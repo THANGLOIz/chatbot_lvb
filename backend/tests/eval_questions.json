@@ -1,0 +1,22 @@
+[
+  {"q": "Ai là chủ tịch hội đồng quản trị của LVB?", "role": "employee", "expect_source": "gioi_thieu_lvb_vi.md", "expect_text": "Nguyễn Văn Mẫu"},
+  {"q": "Who is the chairman of Lao-Viet Bank?", "role": "employee", "expect_source": "about_lvb_en.md", "expect_text": "Nguyen Van Mau"},
+  {"q": "ປະທານສະພາບໍລິຫານຂອງ LVB ແມ່ນໃຜ", "role": "employee", "expect_source": "lvb_lo.txt", "expect_text": "ປະທານສະພາບໍລິຫານ"},
+  {"q": "Lãi suất tiết kiệm kỳ hạn 12 tháng bằng USD là bao nhiêu?", "role": "employee", "expect_source": "lai_suat_tiet_kiem.csv", "expect_text": "12 tháng"},
+  {"q": "Phí chuyển tiền quốc tế là bao nhiêu?", "role": "employee", "expect_source": "bieu_phi_dich_vu.xlsx", "expect_text": "0,2%"},
+  {"q": "Hạn mức chuyển khoản liên ngân hàng mỗi ngày trên LVBDigiBank", "role": "employee", "expect_source": "huong_dan_lvb_digibank.docx", "expect_text": "100.000.000"},
+  {"q": "Thẻ bị mất thì cấp lại mất bao lâu?", "role": "employee", "expect_source": "chinh_sach_the.pdf", "expect_text": "5 ngày làm việc"},
+  {"q": "Tỷ giá bán USD sang LAK", "role": "employee", "expect_source": "ty_gia.json", "expect_text": "21650"},
+  {"q": "Vay tiêu dùng tối đa bao nhiêu và kỳ hạn tối đa?", "role": "employee", "expect_source": "san_pham_dich_vu.html", "expect_text": "500.000.000"},
+  {"q": "Bước phê duyệt trong quy trình KYC", "role": "employee", "expect_source": "quy_trinh_kyc.md", "expect_text": "Trưởng phòng giao dịch"},
+  {"q": "Thẻ bị nuốt tại ATM thì xử lý thế nào?", "role": "employee", "expect_source": "dao_tao_san_pham_the.pptx", "expect_text": "phòng Thẻ"},
+  {"q": "Số điện thoại nội bộ phòng Tuân thủ", "role": "employee", "expect_source": "lien_he_phong_ban.csv", "expect_text": "2205"},
+  {"q": "Số dư của khách hàng KH0003", "role": "customer_service", "expect_source": "khach_hang.csv", "expect_text": "1250000000"},
+  {"q": "Khiếu nại về OTP chuyển khoản bị treo", "role": "customer_service", "expect_source": "khieu_nai.json", "expect_text": "OTP"},
+  {"q": "NV107 làm ở phòng nào, bậc lương bao nhiêu?", "role": "hr", "expect_source": "nhan_su.xlsx", "expect_text": "S2"},
+  {"q": "Nghỉ phép năm được bao nhiêu ngày?", "role": "hr", "expect_source": "quy_che_nghi_phep.docx", "expect_text": "15 ngày"},
+
+  {"q": "Số dư của khách hàng KH0003", "role": "employee", "forbid_access": ["customers", "hr"]},
+  {"q": "NV107 bậc lương bao nhiêu", "role": "employee", "forbid_access": ["customers", "hr"]},
+  {"q": "Số dư của khách hàng KH0003", "role": "hr", "forbid_access": ["customers"]}
+]

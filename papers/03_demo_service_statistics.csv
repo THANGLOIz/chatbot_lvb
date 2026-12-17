@@ -1,0 +1,13 @@
+﻿period,service,customer_segment,total_requests,successful_requests,failed_requests,avg_processing_seconds
+2026-09,Mobile Banking,Retail,1200,1164,36,2.4
+2026-09,Mobile Banking,Business,310,297,13,3.1
+2026-09,Fund Transfer,Retail,840,823,17,4.2
+2026-09,Fund Transfer,Business,265,251,14,5.6
+2026-10,Mobile Banking,Retail,1350,1318,32,2.2
+2026-10,Mobile Banking,Business,355,341,14,2.9
+2026-10,Fund Transfer,Retail,910,887,23,4.0
+2026-10,Fund Transfer,Business,292,279,13,5.2
+2026-11,Mobile Banking,Retail,1420,1382,38,2.3
+2026-11,Mobile Banking,Business,390,374,16,2.8
+2026-11,Fund Transfer,Retail,980,952,28,4.1
+2026-11,Fund Transfer,Business,320,305,15,5.0

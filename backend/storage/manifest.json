@@ -1,0 +1,23 @@
+{
+ "_vector": true,
+ "files": {
+  "customers/khach_hang.csv": "b5f65a84fadc871a9863632d12fecc6e00f53752fdfd35cc778ae3da4c668b81",
+  "customers/khieu_nai.json": "ec58e755e23ec6095c32e7ab13ea01840c5994a5d8e0f9a851e57c1b95863c2f",
+  "hr/nhan_su.xlsx": "afdee7a45a9da0cc384270450712d2d6d1244976431427a6f1d4a779f1d5479c",
+  "hr/quy_che_nghi_phep.docx": "c8c169c39e90931b66078fc380347b473b86f8eee8181c5b49b1aadfcded2850",
+  "internal/dao_tao_san_pham_the.pptx": "aa2e86416cfb01d97b70c37cf2262c22e2feb1c3e80884f2378226f3bacb909c",
+  "internal/lien_he_phong_ban.csv": "ab7f70a5a76ae98b331c28d8bdea55f8ed0e3c8b1cb8cf6157ace76cd5a6ce1e",
+  "internal/quy_trinh_kyc.md": "c0937988f589d1b23efcdbaf2ee534fce4f6d743011ae6b7e2760f9d8538ed8a",
+  "public/about_lvb_en.md": "06db4736d3c8d63ba5228a080ef067c769b37d1fb66d95866f58192e530cf136",
+  "public/bieu_phi_dich_vu.xlsx": "a0eba3190fd960da0208d5ba4205c9c223ec222104616e4486e1df17247556e9",
+  "public/chinh_sach_the.pdf": "cd0593ef7d7e07b57a0ae7be5e7c05668e03db70d1dcbf64f2356691abf1f5f4",
+  "public/gioi_thieu_lvb_vi.md": "3f420446a1e9e8b1e3635e4dd6efb25d22be08a777bcdedcf660e37dca70357d",
+  "public/huong_dan_lvb_digibank.docx": "89dce288cc4893cc14f77b4d71bcacef4821c9be60d4e8d55c430a6dafb861e6",
+  "public/lai_suat_tiet_kiem.csv": "5e112d693f7ab10a64bf1fcfbcd461ecde40666d5ef054ce3c6b7f4aca954c43",
+  "public/lvb_lo.txt": "2ba4397f0d5b8bed601cbbcbaa41680039a0f29da71a1a83faebd076bc5ad8f5",
+  "public/san_pham_dich_vu.html": "c3bcf7e1ddfafc28d145e562a2d741dd5a2b49fc1cba25af8d6a8922d385f79f",
+  "public/ty_gia.json": "dbe374966ddf744a6a6c4c0c281d77c1797267eb04258d97f02ae565b2b25338",
+  "public/ທະນາຄານ_ຮ່ວມທຸລະກິດ_ລາວ_ຫວຽດ_ຈໍາກັດ.pdf": "0e31f4efaefd8379ef04dfd00fad511d2a74ef19c94a51d9ba2c024baf9a4078",
+  "public/chi_nhanh.md": "7785f96a1284330f6d291a9db3ccc8eaad356267259febf6d9e466f1c7ab2284"
+ }
+}
