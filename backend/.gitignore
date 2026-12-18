@@ -1,0 +1,26 @@
+#Python
+__pycache__/
+*.py[cod]
+.venv/
+
+#Enviroment variables
+.env
+.env.*
+!.env.example
+
+#User accounts
+config/users.json
+
+#Internal documents
+data/
+
+#Generated storage
+storage/
+
+#Log
+logs/
+*.log
+
+#Testing
+.pytest_cache/
+.coverage
