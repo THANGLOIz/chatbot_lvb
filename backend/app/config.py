@@ -50,7 +50,7 @@ class Settings:
     top_k: int = field(default_factory=lambda: int(_env("TOP_K", "5")))
     context_chars: int = field(default_factory=lambda: int(_env("CONTEXT_CHARS", "6000")))
 
-    secret_key: str = field(default_factory=lambda: _env("SECRET_KEY", "change-me-please"))
+    secret_key: str = field(default_factory=lambda: _env("SECRET_KEY", ""), repr=False)
     token_ttl_hours: int = field(default_factory=lambda: int(_env("TOKEN_TTL_HOURS", "12")))
     cors_origins: list[str] = field(
         default_factory=lambda: [o.strip() for o in _env("CORS_ORIGINS", "http://localhost:3000,http://localhost:5173").split(",") if o.strip()]
@@ -72,4 +72,50 @@ class Settings:
 
 def get_settings() -> Settings:
     _load_dotenv(ROOT / ".env")
+
+    settings = Settings()
+
+    #Kiem tra khoa bi mat
+    if (
+        len(settings.secret_key.strip()) <32
+        or settings.secret_key == "change-me-please"
+    ):
+        raise ValueError (
+            "SECRET_KEY không hợp lệ. "
+            "Hãy cấu hình SECRET_KEY trong file .env"
+        )
+    #Kiem tra kich thuoc chunk
+    if settings.chunk_chars <= 0:
+        raise ValueError(
+            "CHUNK_CHARS phải lớn hơn 0"
+        )
+    #Kiem tra phan chong lap
+    if not 0 <= settings.chunk_overlap < settings.chunk_chars:
+        raise ValueError(
+            "CHUNK_OVERLAP phải >= 0 nhỏ hơn CHUNK_CHARS"
+        )
+
+    #Kiem tra số lượng kết quả tìm kiếm
+    if not 1 <= settings.top_k <= 15:
+        raise ValueError(
+            "CONTEXT_CHARS phải lớn hơn 0"
+        )
+
+    #Kiem tra thoi gian token
+    if settings.token_ttl_hours <= 0:
+        raise ValueError(
+            "TOKEN_TTL_HOURS phai lon hon 0"
+        )
+
+    #Kiem tra che do tim kiem
+    if settings.retrieval_mode not in (
+        "lexical",
+        "vector",
+        "hybrid"
+    ):
+        raise ValueError(
+            "RETRIEVAL_MODE phai la lexical, vector hoac hybrid"
+        )
+    
+    
     return Settings()
